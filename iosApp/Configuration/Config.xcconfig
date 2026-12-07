@@ -1,3 +1,7 @@
 TEAM_ID=
-BUNDLE_ID=com.dusanstoiljkovic.bookpedia
-APP_NAME=Bookpedia
+
+PRODUCT_NAME=Bookpedia
+PRODUCT_BUNDLE_IDENTIFIER=com.dusanstoiljkovic.bookpedia.Bookpedia$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
