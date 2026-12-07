@@ -1,4 +1,4 @@
-package com.plcoding.bookpedia.core.presentation
+package com.dusanstoiljkovic.bookpedia.core.presentation
 
 import androidx.compose.ui.graphics.Color
 

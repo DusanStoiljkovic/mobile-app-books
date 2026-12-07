@@ -1,4 +1,4 @@
-rootProject.name = "CMP-Bookpedia"
+rootProject.name = "Bookpedia"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

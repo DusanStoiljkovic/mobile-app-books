@@ -1,14 +1,17 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Desktop.
+# Bookpedia
 
-* `/composeApp` is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - `commonMain` is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    `iosMain` would be the right folder for such calls.
+A Kotlin Multiplatform app (Android, iOS, Desktop) for searching books and keeping a personal reading list.
 
-* `/iosApp` contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform, 
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+> Work in progress.
 
+## Tech stack
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+- Kotlin Multiplatform, Compose Multiplatform
+- Ktor (networking), Room (local database), Koin (dependency injection)
+- Coroutines and Flow, MVVM
+
+## Running the app
+
+- Android: `./gradlew :composeApp:assembleDebug`, or run the `composeApp` configuration in Android Studio
+- Desktop: `./gradlew :composeApp:run`
+- iOS: open `iosApp/iosApp.xcodeproj` in Xcode and run
