@@ -1,12 +1,13 @@
-# Bookpedia
+# Reelog
 
-A Kotlin Multiplatform app (Android and iOS) for searching books and keeping a personal reading list.
+A Kotlin Multiplatform app (Android and iOS) for keeping a personal movie diary and watchlist, built on the TMDB API.
 
 > Work in progress.
 
 ## Tech stack
 
 - Kotlin Multiplatform, Compose Multiplatform (Material 3)
+- Ktor Client with kotlinx.serialization
 - Coroutines and Flow, MVVM
 
 ## Project structure
@@ -19,3 +20,7 @@ A Kotlin Multiplatform app (Android and iOS) for searching books and keeping a p
 
 - Android: run the `androidApp` configuration in Android Studio, or `./gradlew :androidApp:assembleDebug`
 - iOS: open `iosApp/iosApp.xcodeproj` in Xcode and run
+
+## Credits
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.

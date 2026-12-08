@@ -1,7 +1,7 @@
 TEAM_ID=
 
-PRODUCT_NAME=Bookpedia
-PRODUCT_BUNDLE_IDENTIFIER=com.dusanstoiljkovic.bookpedia.Bookpedia$(TEAM_ID)
+PRODUCT_NAME=Reelog
+PRODUCT_BUNDLE_IDENTIFIER=com.dusanstoiljkovic.reelog.Reelog$(TEAM_ID)
 
 CURRENT_PROJECT_VERSION=1
 MARKETING_VERSION=1.0

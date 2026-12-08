@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8F188D13244FF2AF8D525772 /* Bookpedia.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bookpedia.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F188D13244FF2AF8D525772 /* Reelog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reelog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -59,7 +59,7 @@
 		D67FE5E7D8B183D29411F1D4 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8F188D13244FF2AF8D525772 /* Bookpedia.app */,
+				8F188D13244FF2AF8D525772 /* Reelog.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,7 +87,7 @@
 			packageProductDependencies = (
 			);
 			productName = iosApp;
-			productReference = 8F188D13244FF2AF8D525772 /* Bookpedia.app */;
+			productReference = 8F188D13244FF2AF8D525772 /* Reelog.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */

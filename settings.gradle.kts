@@ -1,4 +1,4 @@
-rootProject.name = "Bookpedia"
+rootProject.name = "Reelog"
 
 pluginManagement {
     repositories {

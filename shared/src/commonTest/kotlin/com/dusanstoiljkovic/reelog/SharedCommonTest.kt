@@ -1,4 +1,4 @@
-package com.dusanstoiljkovic.bookpedia
+package com.dusanstoiljkovic.reelog
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

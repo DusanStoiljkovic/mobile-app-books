@@ -1,4 +1,4 @@
-package com.dusanstoiljkovic.bookpedia.core.data
+package com.dusanstoiljkovic.reelog.core.data
 
 import io.ktor.client.engine.HttpClientEngine
 

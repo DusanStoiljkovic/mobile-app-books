@@ -1,4 +1,4 @@
-package com.dusanstoiljkovic.bookpedia
+package com.dusanstoiljkovic.reelog
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
