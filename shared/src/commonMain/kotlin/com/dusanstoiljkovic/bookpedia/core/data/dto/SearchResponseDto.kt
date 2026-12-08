@@ -1,4 +1,4 @@
-package com.dusanstoiljkovic.bookpedia.book.data.dto
+package com.dusanstoiljkovic.bookpedia.core.data.dto
 
 import kotlinx.serialization.Serializable
 
