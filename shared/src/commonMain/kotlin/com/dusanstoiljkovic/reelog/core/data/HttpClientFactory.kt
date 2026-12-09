@@ -19,6 +19,7 @@ object HttpClientFactory {
 
     fun create(engine: HttpClientEngine): HttpClient {
        return HttpClient(engine) {
+           expectSuccess = true
            install(ContentNegotiation) {
                json(
                    Json {
