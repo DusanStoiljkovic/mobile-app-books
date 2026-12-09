@@ -11,7 +11,7 @@ class MovieApi(private val httpClient: HttpClient) {
         return httpClient.get("search/movie") {
             parameter("query", query)
             parameter("page", page)
-            parameter("include_adults", false)
+            parameter("include_adult", false)
         }.body()
     }
 
